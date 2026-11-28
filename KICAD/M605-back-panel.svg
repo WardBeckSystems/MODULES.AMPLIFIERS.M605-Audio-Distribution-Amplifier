@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1362 1028" font-family="Overpass Mono, Consolas, ui-monospace, monospace">
+<title>M605 Audio Distribution Amplifier: back panel, rear view of the connectors</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="578.2" y="53.8" font-size="22.0" dominant-baseline="middle" text-anchor="middle" fill="#1F1E1C" font-weight="700">Connector · rear view</text>
+<rect x="508.2" y="103.8" width="140.0" height="812.0" fill="#E9E4D4" stroke="#6D6A63" stroke-width="3.00"/>
+<rect x="518.2" y="139.4" width="54.0" height="28.0" fill="#2E6B34" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="545.2" y="153.4" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-weight="700">1</text>
+<text x="506.2" y="153.4" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#2E6B34">AUD-J0-INPUT-A-PPEARS-AT-PINS</text>
+<rect x="584.2" y="139.4" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="611.2" y="153.4" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">A</text>
+<rect x="518.2" y="179.0" width="54.0" height="28.0" fill="#2E6B34" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="545.2" y="193.0" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-weight="700">2</text>
+<text x="506.2" y="193.0" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#2E6B34">AUD-J0-INPUT-A-PPEARS-AT-PINS</text>
+<rect x="584.2" y="179.0" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="611.2" y="193.0" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">B</text>
+<rect x="518.2" y="337.4" width="54.0" height="28.0" fill="#1F5F8B" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="545.2" y="351.3" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-weight="700">6</text>
+<text x="506.2" y="351.3" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#1F5F8B">AMPIFIER-OUTPUT-ORIGINAT-ING-FROM-PINS-18</text>
+<rect x="584.2" y="337.4" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="611.2" y="351.3" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">F</text>
+<rect x="518.2" y="376.9" width="54.0" height="28.0" fill="#7A4E2A" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="545.2" y="390.9" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-weight="700">7</text>
+<text x="506.2" y="390.9" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#7A4E2A">THREE-LED-INDICATOR-CIRCUITS</text>
+<rect x="584.2" y="376.9" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="611.2" y="390.9" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">H</text>
+<rect x="518.2" y="654.1" width="54.0" height="28.0" fill="#1F5F8B" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="545.2" y="668.1" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-weight="700">14</text>
+<text x="506.2" y="668.1" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#1F5F8B">AMPIFIER-OUTPUT-ORIGINAT-ING-FROM-PINS-18</text>
+<rect x="584.2" y="654.1" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="611.2" y="668.1" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">R</text>
+<rect x="518.2" y="733.4" width="54.0" height="28.0" fill="#7A4E2A" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="545.2" y="747.4" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-weight="700">16</text>
+<text x="506.2" y="747.4" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#7A4E2A">THREE-LED-INDICATOR-CIRCUITS</text>
+<rect x="584.2" y="733.4" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="611.2" y="747.4" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">T</text>
+<rect x="518.2" y="812.5" width="54.0" height="28.0" fill="#1F5F8B" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="545.2" y="826.5" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-weight="700">18</text>
+<text x="506.2" y="826.5" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#1F5F8B">AMPIFIER-OUTPUT-ORIGINAT-ING</text>
+<rect x="584.2" y="812.5" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="611.2" y="826.5" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">V</text>
+<rect x="518.2" y="852.2" width="54.0" height="28.0" fill="#1F5F8B" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="545.2" y="866.1" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-weight="700">19</text>
+<text x="506.2" y="866.1" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#1F5F8B">AMPIFIER-OUTPUT-ORIGINAT-ING</text>
+<rect x="584.2" y="852.2" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="611.2" y="866.1" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">W</text>
+<rect x="40.0" y="963.8" width="24.0" height="24.0" fill="#2E6B34" stroke="none" stroke-width="0.00"/>
+<text x="74.0" y="975.8" font-size="16.0" dominant-baseline="middle" text-anchor="start" fill="#1F1E1C">input</text>
+<rect x="280.0" y="963.8" width="24.0" height="24.0" fill="#1F5F8B" stroke="none" stroke-width="0.00"/>
+<text x="314.0" y="975.8" font-size="16.0" dominant-baseline="middle" text-anchor="start" fill="#1F1E1C">output</text>
+<rect x="520.0" y="963.8" width="24.0" height="24.0" fill="#A52A22" stroke="none" stroke-width="0.00"/>
+<text x="554.0" y="975.8" font-size="16.0" dominant-baseline="middle" text-anchor="start" fill="#1F1E1C">power</text>
+<rect x="760.0" y="963.8" width="24.0" height="24.0" fill="#333333" stroke="none" stroke-width="0.00"/>
+<text x="794.0" y="975.8" font-size="16.0" dominant-baseline="middle" text-anchor="start" fill="#1F1E1C">ground / shield</text>
+<rect x="1000.0" y="963.8" width="24.0" height="24.0" fill="#7A4E2A" stroke="none" stroke-width="0.00"/>
+<text x="1034.0" y="975.8" font-size="16.0" dominant-baseline="middle" text-anchor="start" fill="#1F1E1C">control</text>
+<rect x="1240.0" y="963.8" width="24.0" height="24.0" fill="#555555" stroke="none" stroke-width="0.00"/>
+<text x="1274.0" y="975.8" font-size="16.0" dominant-baseline="middle" text-anchor="start" fill="#1F1E1C">other</text>
+</svg>
