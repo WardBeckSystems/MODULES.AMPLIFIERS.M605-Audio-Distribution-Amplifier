@@ -7,100 +7,79 @@
  "verified": null,
  "derived": true,
  "variant_of": "M605A",
- "pins": [
-  {
-   "pin": "1",
-   "signal": "AUD J0 INPUT A PPEARS AT PINS",
-   "kind": "in",
-   "pair": null,
-   "polarity": null,
-   "confidence": "variant",
-   "read_from": "prose",
-   "file": "DOCUMENTS/Internal and Eng Notes and drawings/Quotations brochures and misc papers/19xx - DOC - US Sales Brochure pg 17.jpg",
-   "page": 1
-  },
-  {
-   "pin": "2",
-   "signal": "AUD J0 INPUT A PPEARS AT PINS",
-   "kind": "in",
-   "pair": null,
-   "polarity": null,
-   "confidence": "variant",
-   "read_from": "prose",
-   "file": "DOCUMENTS/Internal and Eng Notes and drawings/Quotations brochures and misc papers/19xx - DOC - US Sales Brochure pg 17.jpg",
-   "page": 1
-  },
-  {
-   "pin": "6",
-   "signal": "AMPIFIER OUTPUT ORIGINAT ING FROM PINS 18",
-   "kind": "out",
-   "pair": null,
-   "polarity": null,
-   "confidence": "variant",
-   "read_from": "prose",
-   "file": "DOCUMENTS/Internal and Eng Notes and drawings/Quotations brochures and misc papers/19xx - DOC - US Sales Brochure pg 17.jpg",
-   "page": 1
-  },
-  {
-   "pin": "7",
-   "signal": "THREE LED INDICATOR CIRCUITS",
-   "kind": "control",
-   "pair": null,
-   "polarity": null,
-   "confidence": "variant",
-   "read_from": "prose",
-   "file": "DOCUMENTS/Internal and Eng Notes and drawings/Quotations brochures and misc papers/19xx - DOC - US Sales Brochure pg 19.jpg",
-   "page": 1
-  },
-  {
-   "pin": "14",
-   "signal": "AMPIFIER OUTPUT ORIGINAT ING FROM PINS 18",
-   "kind": "out",
-   "pair": null,
-   "polarity": null,
-   "confidence": "variant",
-   "read_from": "prose",
-   "file": "DOCUMENTS/Internal and Eng Notes and drawings/Quotations brochures and misc papers/19xx - DOC - US Sales Brochure pg 17.jpg",
-   "page": 1
-  },
-  {
-   "pin": "16",
-   "signal": "THREE LED INDICATOR CIRCUITS",
-   "kind": "control",
-   "pair": null,
-   "polarity": null,
-   "confidence": "variant",
-   "read_from": "prose",
-   "file": "DOCUMENTS/Internal and Eng Notes and drawings/Quotations brochures and misc papers/19xx - DOC - US Sales Brochure pg 19.jpg",
-   "page": 1
-  },
-  {
-   "pin": "18",
-   "signal": "AMPIFIER OUTPUT ORIGINAT ING",
-   "kind": "out",
-   "pair": null,
-   "polarity": null,
-   "confidence": "variant",
-   "read_from": "prose",
-   "file": "DOCUMENTS/Internal and Eng Notes and drawings/Quotations brochures and misc papers/19xx - DOC - US Sales Brochure pg 17.jpg",
-   "page": 1
-  },
-  {
-   "pin": "19",
-   "signal": "AMPIFIER OUTPUT ORIGINAT ING",
-   "kind": "out",
-   "pair": null,
-   "polarity": null,
-   "confidence": "variant",
-   "read_from": "prose",
-   "file": "DOCUMENTS/Internal and Eng Notes and drawings/Quotations brochures and misc papers/19xx - DOC - US Sales Brochure pg 17.jpg",
-   "page": 1
-  }
- ],
  "straps": [],
  "power": [],
  "sources": [
   "DOCUMENTS/Internal and Eng Notes and drawings/Quotations brochures and misc papers/19xx - DOC - US Sales Brochure pg 17.jpg",
   "DOCUMENTS/Internal and Eng Notes and drawings/Quotations brochures and misc papers/19xx - DOC - US Sales Brochure pg 19.jpg"
- ]
+ ],
+ "pins": [
+  {
+   "connector": "",
+   "pin": "1",
+   "signal": "AUD J0 INPUT A PPEARS AT PINS",
+   "kind": "in",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "2",
+   "signal": "AUD J0 INPUT A PPEARS AT PINS",
+   "kind": "in",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "6",
+   "signal": "AMPIFIER OUTPUT ORIGINAT ING FROM PINS 18",
+   "kind": "out",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "7",
+   "signal": "THREE LED INDICATOR CIRCUITS",
+   "kind": "control",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "14",
+   "signal": "AMPIFIER OUTPUT ORIGINAT ING FROM PINS 18",
+   "kind": "out",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "16",
+   "signal": "THREE LED INDICATOR CIRCUITS",
+   "kind": "control",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "18",
+   "signal": "AMPIFIER OUTPUT ORIGINAT ING",
+   "kind": "out",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "19",
+   "signal": "AMPIFIER OUTPUT ORIGINAT ING",
+   "kind": "out",
+   "port": null,
+   "polarity": null
+  }
+ ],
+ "built_from": {
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/IO/M605.pins.json"
+ }
 }
