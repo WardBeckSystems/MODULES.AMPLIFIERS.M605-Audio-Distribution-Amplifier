@@ -12,6 +12,6 @@ _Ward Beck Systems WBS M605_
 
 Ward Beck Systems WBS M605. As pictured As pictured
 
-![M605 - Audio Distribution Amplifier - 227540400952 - 01.jpg](<M605 - Audio Distribution Amplifier - 227540400952 - 01.jpg>)
-![M605 - Audio Distribution Amplifier - 227540400952 - 02.jpg](<M605 - Audio Distribution Amplifier - 227540400952 - 02.jpg>)
-![M605 - Audio Distribution Amplifier - 227540400952 - 03.jpg](<M605 - Audio Distribution Amplifier - 227540400952 - 03.jpg>)
+![M605 - Audio Distribution Amplifier - 227540400952 - 01.jpg](<227540400952 - 01.jpg>)
+![M605 - Audio Distribution Amplifier - 227540400952 - 02.jpg](<227540400952 - 02.jpg>)
+![M605 - Audio Distribution Amplifier - 227540400952 - 03.jpg](<227540400952 - 03.jpg>)
